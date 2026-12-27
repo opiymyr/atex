@@ -1,0 +1,40 @@
+.page-nav {
+  position: absolute;
+  top: var(--page-pad, 61px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.page-tools {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  height: 52px;
+}
+
+.page-tools_actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.page-tools_btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.page-tools_btn:hover {
+  background: var(--color-cell-header);
+  color: var(--color-accent);
+}

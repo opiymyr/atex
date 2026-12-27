@@ -1,0 +1,92 @@
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --color-primary: rgb(18, 70, 226);
+  --color-primary-dark: rgb(5, 60, 184);
+  --color-primary-bg: rgb(231, 236, 252);
+  --color-sky: rgb(199, 223, 255);
+  --color-cyan: rgb(18, 181, 226);
+
+  --color-gray: rgb(100, 116, 139);
+  --color-gray-dark: rgb(51, 65, 85);
+  --color-light: rgb(203, 213, 225);
+  --color-gray-light: rgb(228, 228, 228);
+
+  --color-red: rgb(220, 38, 38);
+  --color-red-bright: rgb(226, 18, 67);
+  --color-red-bg: rgb(249, 220, 220);
+
+  --color-yellow: rgb(226, 184, 18);
+  --color-orange: rgb(217, 119, 6);
+  --color-orange-bg: rgb(249, 233, 215);
+
+  --color-green: rgb(22, 163, 74);
+  --color-green-bright: rgb(18, 226, 160);
+  --color-green-bg: rgb(218, 240, 226);
+
+  --color-purple: rgb(129, 18, 226);
+  --color-purple-light: rgb(199, 144, 241);
+
+  --color-white: rgb(255, 255, 255);
+  --color-black: rgb(6, 10, 21);
+
+  --color-cell: color-mix(in srgb, var(--color-primary-bg) 55%, white);
+  --color-cell-header: color-mix(in srgb, var(--color-primary) 15%, white);
+
+  --color-page: #E5E5F0;                
+  --color-surface: var(--color-white);   
+  --color-text: var(--color-black);      
+  --color-on-primary: var(--color-white); 
+  --color-accent: var(--color-primary); 
+
+  --color-focus-bg: color-mix(in srgb, var(--color-primary) 18%, white);
+  --color-green-bg-hover: var(--color-green-bg-hover);
+  --color-red-bg-hover: var(--color-red-bg-hover);
+  --color-orange-bg-hover: var(--color-orange-bg-hover);
+  --color-purple-bg: color-mix(in srgb, var(--color-purple) 15%, white);}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-page: #060a15;
+  --color-surface: #101722;
+  --color-text: #edf2fa;
+  --color-gray-dark: #c0cce0;
+  --color-gray: #91a3bc;
+
+  --color-primary: #1246e2;
+  --color-primary-dark: #053cb8;
+  --color-on-primary: #ffffff;
+  --color-accent: #99bbff;
+  --color-primary-bg: #1c2739;
+  --color-focus-bg: #243758;
+  --color-sky: #30496e;
+
+  --color-cell: #182131;
+  --color-cell-header: #243758;
+  --color-light: #222e43;
+  --color-gray-light: #34445c;
+
+  --color-green: #83e4a4;
+  --color-green-bg: #193b39;
+  --color-green-bg-hover: #254e3c;
+
+  --color-red: #ff91ab;
+  --color-red-bright: #ff91ab;
+  --color-red-bg: #3c222f;
+  --color-red-bg-hover: #522b3a;
+
+  --color-orange: #ffd18a;
+  --color-orange-bg: #3f301f;
+  --color-orange-bg-hover: #554027;
+
+  --color-purple: #d4adff;
+  --color-purple-bg: #35234d;
+}
+
+:root {
+  --radius-sm: 8px;
+  --radius-md: 24px;
+  --radius-lg: 36px;
+  --radius-full: 9999px;
+}

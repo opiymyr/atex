@@ -1,0 +1,40 @@
+.tabs {
+  display: inline-flex;
+  gap: 4px;
+  box-sizing: border-box;
+  height: 52px;
+  padding: 4px;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  min-width: 108px;
+  height: 44px;
+  padding: 0 12px;
+  border: none;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-gray-dark);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tab:hover {
+  background: var(--color-sky);
+  color: var(--color-accent);
+}
+
+.tab-selected,
+.tab-selected:hover {
+  background: var(--color-cell-header);
+  color: var(--color-accent);
+}

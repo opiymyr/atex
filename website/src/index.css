@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  font-family: 'Google Sans', system-ui, sans-serif;
+  background: var(--color-page);
+  color: var(--color-text);
+}
+.search [class*='tabs'] > :nth-child(4) {
+  display: none;
+} 
+
+.list {
+  justify-content: flex-start;
+  height: auto;
+  min-height: 0;
+}
+
+.list > :last-child {
+  margin-top: auto;
+}

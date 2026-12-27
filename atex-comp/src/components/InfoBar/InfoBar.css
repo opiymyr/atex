@@ -1,0 +1,27 @@
+.info-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 146px;
+  height: 28px;
+  color: var(--color-accent);
+}
+
+.info-bar_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 28px;
+}
+
+.info-bar_icon svg {
+  flex-shrink: 0;
+}
+
+.info-bar_skeleton {
+  width: 92px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background: var(--color-cell-header);
+}

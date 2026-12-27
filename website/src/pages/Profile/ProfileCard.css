@@ -1,0 +1,61 @@
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.profile-card_user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-card_avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--color-cell-header);
+  color: var(--color-accent);
+}
+
+.profile-card_name {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+  color: var(--color-accent);
+}
+
+/* Должность, контакты и почта — подряд, с небольшим промежутком */
+.profile-card_lines {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.profile-card_line {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+.profile-card_label {
+  color: var(--color-accent);
+}
+
+.profile-card_updated {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-gray-dark);
+}

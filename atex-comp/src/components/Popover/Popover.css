@@ -1,0 +1,19 @@
+.popover {
+  position: relative;
+}
+
+.popover_panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  z-index: 20;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--color-text) 16%, transparent);
+}
+
+.popover_panel-left {
+  left: 0;
+}
+
+.popover_panel-right {
+  right: 0;
+}

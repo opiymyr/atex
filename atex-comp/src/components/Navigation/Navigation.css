@@ -1,0 +1,20 @@
+.navigation {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  width: 488px;
+  height: 52px;
+  padding: 4px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+}
+
+.navigation--compact {
+  width: 196px;
+}
+
+.navigation .navigcom:not(:hover):not(.navigcom-selected),
+.navigation .navig:not(:hover):not(.navigcom-selected):not(.navig-selected) {
+  background: transparent;
+}

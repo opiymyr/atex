@@ -1,0 +1,124 @@
+.notes {
+  --page-pad: 61px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  padding: var(--page-pad);
+  color: var(--color-text);
+}
+
+.notes_nav {
+  position: absolute;
+  top: var(--page-pad);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.notes_main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.notes_top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  height: 52px;
+}
+
+.notes_top-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notes_icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.notes_icon-btn:hover {
+  background: var(--color-cell-header);
+  color: var(--color-accent);
+}
+
+/* Подсказка «Выберите заявку…» */
+.notes_banner {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 16px;
+  min-height: 80px;
+  padding: 0 28px;
+  border-radius: var(--radius-full);
+  background: var(--color-sky);
+  color: var(--color-accent);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.notes_banner svg {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+}
+
+.notes_title{
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.notes_heading {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.notes_table .table > div:not(.table_footer) .row {
+  cursor: pointer;
+}
+
+.notes_table .table > div:not(.table_footer) .row .cell:nth-last-child(2) {
+  min-width: 140px;
+}
+
+.notes_bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* Карточки по 310px: сколько влезет в ряд (на макете 1440px — четыре) */
+.notes_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 310px);
+  gap: 26px;
+  justify-content: start;
+  align-items: start;
+}
+
+.notes_pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}

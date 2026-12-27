@@ -1,0 +1,206 @@
+.orders {
+  --page-pad: 61px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  padding: var(--page-pad);
+  color: var(--color-text);
+}
+
+.orders_nav {
+  position: absolute;
+  top: var(--page-pad);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10 ;
+}
+
+.orders_main > .tabs {
+  align-self: flex-start;
+}
+
+.orders_main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.orders_top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  height: 52px;
+}
+
+.orders_top-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.orders_icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.orders_icon-btn:hover {
+  background: var(--color-cell-header);
+  color: var(--color-accent);
+}
+
+.orders_title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.orders_reset {
+  align-self: flex-start;
+  height: 36px;
+  padding: 0 16px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-cell-header);
+  color: var(--color-accent);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.orders_bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.orders_bottom > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.orders_bottom .list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+
+.orders_heading {
+  margin: 0 0 12px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.actions-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-sizing: border-box;
+  width: max-content;
+  padding: 12px;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.actions-menu_item {
+  height: 44px;
+  padding: 0 16px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.actions-menu_item:hover {
+  background: var(--color-sky);
+  color: var(--color-accent);
+}
+
+.actions-menu_item--on {
+  background: var(--color-cell-header);
+  color: var(--color-accent);
+}
+
+.orders .table > div:not(.table_footer) .row .cell:last-child {
+  width: fit-content !important;
+  margin: 0 11px;
+}
+
+.orders_actions {
+  display: flex;
+  align-items: center;
+  gap: 98px;
+}
+
+.orders_btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-sizing: border-box;
+  width: 197px;
+  height: 64px;
+  padding: 0 12px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 23px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.orders_btn svg {
+  flex-shrink: 0;
+  width: 29px;
+  height: 29px;
+}
+
+.orders_btn--work {
+  width: 238px;
+  background: var(--color-green-bg);
+  color: var(--color-green);
+}
+
+.orders_table .table > div:not(.table_footer) .row {
+  cursor: pointer;
+}
+
+.orders_bottom > div:nth-child(2) .compact-row > *:last-child,
+.orders_bottom > div:nth-child(3) .compact-row > *:last-child {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 16px;
+  border-radius: var(--radius-lg);
+  background: var(--color-sky);
+  color: var(--color-accent);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
